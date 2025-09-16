@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|c:\\users\\fmayberry1s\\desktop\\review exercises\\ch07\\simplecalculatorvalidation\\simplecalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|solutionrelative:simplecalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|c:\\users\\fmayberry1s\\desktop\\review exercises\\ch07\\simplecalculatorvalidation\\simplecalculator\\simplecalculator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|solutionrelative:simplecalculator\\simplecalculator.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\simplecalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0302CA61-E0BA-4714-AFCE-F09AC70A7112}|SimpleCalculator\\SimpleCalculator.csproj|solutionrelative:simplecalculator\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "SimpleCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\Form1.cs*",
+              "RelativeToolTip": "SimpleCalculator\\Form1.cs*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAmwGAAAAB4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:49:26.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\Form1.cs",
+              "RelativeDocumentMoniker": "SimpleCalculator\\Form1.cs",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\Form1.cs [Design]*",
+              "RelativeToolTip": "SimpleCalculator\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T17:49:15.949Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SimpleCalculator.csproj",
+              "DocumentMoniker": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\SimpleCalculator.csproj",
+              "RelativeDocumentMoniker": "SimpleCalculator\\SimpleCalculator.csproj",
+              "ToolTip": "C:\\Users\\FMayberry1s\\Desktop\\Review Exercises\\ch07\\SimpleCalculatorValidation\\SimpleCalculator\\SimpleCalculator.csproj",
+              "RelativeToolTip": "SimpleCalculator\\SimpleCalculator.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-15T17:49:13.007Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
